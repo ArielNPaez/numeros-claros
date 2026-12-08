@@ -1,4 +1,4 @@
-    // =========================================================================
+       // =========================================================================
         // CONFIGURACIÓN PRINCIPAL: Reemplazá este número por tu WhatsApp real
         // Formato internacional sin "+" ni espacios (Ej: 549 + 2901 + número)
         // =========================================================================
@@ -74,7 +74,7 @@
             revealElements.forEach(el => revealObserver.observe(el));
         });
 
-        tailwind.config = {
+                tailwind.config = {
             theme: {
                 extend: {
                     fontFamily: {
@@ -99,5 +99,4 @@
                 }
             }
         }
-
        
